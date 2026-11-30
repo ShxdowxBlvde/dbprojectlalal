@@ -1,0 +1,14 @@
+# Секреты и пароли
+.env
+
+# Виртуальное окружение Python
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+.idea/
+.vscode/
